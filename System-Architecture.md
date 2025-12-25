@@ -20,5 +20,5 @@ Grafana is used to visualize historical data stored in InfluxDB.
 ### Data Flow Overview
 
 Sensors + Webcam → Raspberry Pi → MQTT / InfluxDB  
-MQTT → WSL → CSV files → Firebase → Web Dashboard  
+MQTT → WSL → CSV files → Windows → Firebase → Web Dashboard  
 InfluxDB → Grafana
